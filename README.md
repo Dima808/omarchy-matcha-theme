@@ -1,8 +1,8 @@
+![Matcha wallpaper collection](cover.png)
+
 # Matcha for Omarchy
 
 Warm rice paper, pine green and brushed ink. A light theme with 2 wallpapers.
-
-![Matcha theme preview](preview.png)
 
 Background `#f7f2e4` · Foreground `#232e24` · Accent `#40653c`
 
@@ -24,6 +24,10 @@ omarchy theme bg next
 ## What's included
 
 The standard Omarchy palette, shell colors and wallpapers. The preview is rendered with Omarchy’s theme checker. This package leaves your desktop layout, shortcuts, plugins and icon set in place. Custom widgets, animated borders and Studio are separate from the theme.
+
+## Standard Omarchy preview
+
+![Matcha standard theme preview](preview.png)
 
 ## Wallpapers
 
